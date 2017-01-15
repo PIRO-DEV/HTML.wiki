@@ -5,6 +5,7 @@
 <head>
 	<meta charset="UTF-8">
 	<title>Project SiS</title>
+<styles>
 	/* Website template by freewebsitetemplates.com */
 @font-face {
 	font-family: 'Abel-Regular';
@@ -512,7 +513,7 @@ p a:hover {
 #connect a.twitter {
 	background-position: 0 -120px;
 }
-
+</styles>
 </head>
 <body>
 	<div id="header">
